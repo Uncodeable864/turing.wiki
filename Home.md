@@ -1,3 +1,3 @@
 Welcome to `turing`! Turing is a programing language meant to be a [Turing machine](https://en.wikipedia.org/wiki/Turing_machine). It is named after [Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing), the inventor of the Turing machine. Continue reading to learn more about `turing`.
 
-FYI: When the Wiki says `turing`(with the styling) the means the programing language. When the Wiki says Turing or Turing machine, this means the machine thought up by Alan Turing.
+FYI: When the Wiki says `turing` (with the styling) or turning (lowercase), that means the programing language. When the Wiki says Turing or Turing machine, this means the machine was thought up by Alan Turing.
